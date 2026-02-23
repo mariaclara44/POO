@@ -54,6 +54,6 @@ console.log(minhaNave);
 console.log(minhaNaveJedi.ativarHiperespaco());
 console.log(minhaNaveSith.voar());
 
-console.log(minhaNave());
+console.log(minhaNave.receberInfo());
 console.log(minhaNaveJedi.ativarHiperespaco());
 console.log(minhaNaveSith.ativarHiperespaco());
